@@ -88,6 +88,7 @@ Open Arabic Datasets
 
 ## Learning
 Learning materials written for Arabic audiences
+* [3ammiya](https://3ammiya.com/en/learn-egyptian-phrases/dictionary) - Free Egyptian Arabic dictionary and phrase guide with Arabic and Franco/Arabizi search, examples, and usage notes.
 * [Ar cheat-sheet](http://www.git-tower.com/blog/git-cheat-sheet-ar) - Git Cheat Sheet in Arabic.
 * [ArabicGit](http://www.arabicgit.com/) - Learn Git in Arabic.
 * [simple-guide](http://www.arabicgit.com/simple-guide/) - A simple guide in Arabic to get started using Git.
